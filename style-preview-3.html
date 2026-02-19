@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 3 - Bold & Dramatic</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #0A0A0A;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .label {
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #C8FF00;
+    color: #000;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .card {
+    max-width: 520px;
+    width: 100%;
+    padding: 48px 0;
+  }
+
+  .progress {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 48px;
+  }
+
+  .progress-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 48px;
+    color: #C8FF00;
+    line-height: 1;
+  }
+
+  .progress-label {
+    color: #555;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 52px;
+    color: white;
+    margin-bottom: 40px;
+    line-height: 1.1;
+    letter-spacing: 1px;
+  }
+
+  .options {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .option {
+    padding: 20px 24px;
+    border-left: 3px solid #222;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    color: #666;
+    transition: all 0.15s;
+    letter-spacing: 0.5px;
+  }
+
+  .option:hover { border-left-color: #C8FF00; color: #fff; background: rgba(200,255,0,0.03); }
+  .option.selected { border-left-color: #C8FF00; color: #C8FF00; }
+
+  .bottom {
+    margin-top: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .dots {
+    display: flex;
+    gap: 6px;
+  }
+
+  .dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #333;
+  }
+  .dot.active { background: #C8FF00; }
+
+  .next {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 18px;
+    color: #C8FF00;
+    letter-spacing: 2px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+  <div class="label">Style 3 — Bold & Dramatic</div>
+  <div class="card">
+    <div class="progress">
+      <div class="progress-num">03</div>
+      <div class="progress-label">of 05<br>questions</div>
+    </div>
+    <h1>Your ideal weekend looks like...</h1>
+    <div class="options">
+      <div class="option">Hiking somewhere new and pushing limits</div>
+      <div class="option selected">A quiet morning, book, and a perfect cup of coffee</div>
+      <div class="option">Brunch with friends, see where the day goes</div>
+      <div class="option">Farmers market, slow walk, home-cooked meal</div>
+    </div>
+    <div class="bottom">
+      <div class="dots">
+        <div class="dot active"></div>
+        <div class="dot active"></div>
+        <div class="dot active"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
+      <div class="next">NEXT →</div>
+    </div>
+  </div>
+</body>
+</html>

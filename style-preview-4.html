@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 4 - Warm & Cozy</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Lato', sans-serif;
+    background: linear-gradient(160deg, #F5ECD7 0%, #E8D5B7 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .label {
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #6B4423;
+    color: #F5ECD7;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .card {
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 24px;
+    padding: 48px 44px;
+    max-width: 520px;
+    width: 100%;
+    box-shadow: 0 8px 40px rgba(107,68,35,0.12);
+    border: 1px solid rgba(255,255,255,0.8);
+  }
+
+  .header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 36px;
+  }
+
+  .bean-icon {
+    font-size: 24px;
+  }
+
+  .brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    color: #6B4423;
+    font-weight: 700;
+  }
+
+  .progress-track {
+    flex: 1;
+    height: 4px;
+    background: rgba(107,68,35,0.15);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+
+  .progress-fill {
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(90deg, #C47B2B, #E8A44A);
+    border-radius: 2px;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: #3D2008;
+    margin-bottom: 32px;
+    line-height: 1.35;
+  }
+
+  .options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .option {
+    padding: 16px 20px;
+    border-radius: 12px;
+    border: 1.5px solid rgba(107,68,35,0.15);
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 400;
+    color: #5C3A1E;
+    transition: all 0.2s;
+    background: rgba(255,255,255,0.5);
+  }
+
+  .option:hover { border-color: #C47B2B; background: rgba(196,123,43,0.07); }
+  .option.selected { border-color: #C47B2B; background: #C47B2B; color: white; }
+
+  .footer {
+    margin-top: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .step-text {
+    font-size: 12px;
+    color: #A07850;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+  }
+
+  .next-btn {
+    padding: 12px 28px;
+    background: #6B4423;
+    color: #F5ECD7;
+    border: none;
+    border-radius: 100px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'Lato', sans-serif;
+    letter-spacing: 0.5px;
+  }
+</style>
+</head>
+<body>
+  <div class="label">Style 4 — Warm & Cozy</div>
+  <div class="card">
+    <div class="header">
+      <span class="bean-icon">☕</span>
+      <span class="brand">Basecamp Coffee</span>
+      <div class="progress-track"><div class="progress-fill"></div></div>
+    </div>
+    <h1>Your ideal weekend looks like...</h1>
+    <div class="options">
+      <div class="option">Hiking somewhere new and pushing limits</div>
+      <div class="option selected">A quiet morning, book, and a perfect cup of coffee</div>
+      <div class="option">Brunch with friends, see where the day goes</div>
+      <div class="option">Farmers market, slow walk, home-cooked meal</div>
+    </div>
+    <div class="footer">
+      <span class="step-text">Question 3 of 5</span>
+      <button class="next-btn">Continue</button>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 2 - Minimal & Clean</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #FAFAFA;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .label {
+    position: fixed;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #222;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .card {
+    background: white;
+    border-radius: 8px;
+    padding: 56px 48px;
+    max-width: 520px;
+    width: 100%;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 4px 16px rgba(0,0,0,0.04);
+  }
+
+  .progress-bar {
+    height: 2px;
+    background: #eee;
+    border-radius: 1px;
+    margin-bottom: 48px;
+    position: relative;
+  }
+
+  .progress-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 60%;
+    background: #222;
+    border-radius: 1px;
+  }
+
+  .step {
+    font-size: 11px;
+    font-weight: 500;
+    color: #bbb;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  h1 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 40px;
+    line-height: 1.4;
+  }
+
+  .options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .option {
+    padding: 16px 20px;
+    border-radius: 6px;
+    border: 1px solid #e8e8e8;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 400;
+    color: #444;
+    transition: all 0.15s;
+  }
+
+  .option:hover { border-color: #222; color: #111; }
+  .option.selected { border-color: #222; background: #222; color: white; }
+
+  .next-btn {
+    margin-top: 32px;
+    width: 100%;
+    padding: 14px;
+    background: #111;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+  }
+</style>
+</head>
+<body>
+  <div class="label">Style 2 — Minimal & Clean</div>
+  <div class="card">
+    <div class="progress-bar"><div class="progress-fill"></div></div>
+    <div class="step">Question 3 of 5</div>
+    <h1>Your ideal weekend looks like...</h1>
+    <div class="options">
+      <div class="option">Hiking somewhere new and pushing limits</div>
+      <div class="option selected">A quiet morning, book, and a perfect cup of coffee</div>
+      <div class="option">Brunch with friends, see where the day goes</div>
+      <div class="option">Farmers market, slow walk, home-cooked meal</div>
+    </div>
+    <button class="next-btn">Continue →</button>
+  </div>
+</body>
+</html>
